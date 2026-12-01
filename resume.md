@@ -8,32 +8,38 @@ silvia@dbsmasher.com · [linkedin.com/in/silviabotros](https://www.linkedin.com/
 
 ## Summary
 
-Senior IC architect with 14+ years operating data infrastructure and reliability programs at internet scale. Currently lead architect on Twilio's central SRE organization. Co-author of *High Performance MySQL, 4th Edition* (O'Reilly). Operate as a force multiplier across engineering orgs — shaping architecture decisions, leading reliability programs, and growing the people and patterns that let teams build durable systems. Looking for Distinguished Engineer / Architect roles where the work is horizontal, the systems are critical, and the leverage comes from raising the bar for everyone around me.
+Senior IC architect with nearly 15 years in data infrastructure and reliability at internet scale. Currently lead architect for Twilio's central SRE organization, setting the company's technical vision for reliability and leading its observability replatform. Co-author of *High Performance MySQL, 4th Edition* (O'Reilly). I work horizontally: defining how an engineering org measures reliability, shaping the platforms it runs on, and growing the senior engineers who carry that forward. Seeking Distinguished Engineer roles where the systems are critical and the leverage is company-wide.
 
 ## Selected Impact
 
-- Lead architect on Twilio's **central SRE organization** and all company-wide SRE initiatives (2023–present), with cross-product reliability scope across **2,000+ engineers** — including the operational review dashboards that drive leadership's weekly reliability review.
-- Drove cross-org incident response and post-incident learning at Twilio across **5,000+ engineers** during the 2019–2022 stint — turning outages into durable system and process change.
-- Led Box's planning to migrate **thousands of MySQL databases** from on-prem datacenter to Google Cloud — strategy, sequencing, and risk model for one of the largest data-tier moves on the company's roadmap.
-- Joined SendGrid as the sole full-time database engineer in 2012; grew and led a team of five and became its architect by 2019, supporting a mail pipeline that delivered **trillions of emails**.
-- Co-authored *High Performance MySQL, 4th Edition* (O'Reilly, 2021) — the current edition of the canonical reference on operating MySQL at scale.
-- Influential thought leadership on senior-IC craft — "On Being a Principal Engineer" (2019) and a body of LeadDev work — used widely as a reference for the principal-engineer track.
+- Co-leading, with Twilio's SRE org leader, the **technical vision for how all of Twilio engineering defines and measures reliability**, backed by codified, policy-driven reliability scoring per engineering domain.
+- Lead architect on Twilio's **observability replatform**: moving from a fully proprietary stack to open-source components and managed services.
+- Owned company-scale incident response and post-incident learning at Twilio across **5,000+ engineers** (2019–2022).
+- Built SendGrid's database function from a team of one to five, running the MySQL tier behind a pipeline that delivered **trillions of emails**.
+- Co-authored *High Performance MySQL, 4th Edition* (O'Reilly, 2021).
 
 ## Experience
 
 ### Twilio — Sr Architect, SRE Org
 *Oct 2023 – Present · Remote*
 
-- Architect on the central team reporting to the Chief Architect; horizontal scope across roughly **2,000 engineers** and multiple Twilio products.
-- **Lead architect for Twilio's central SRE organization** and its slate of company-wide SRE initiatives — owning the architectural direction that ties reliability programs to engineering practice across the company.
-- Lead architect on the **operational review dashboards** used in leadership's weekly reliability review — defining the metrics, signals, and rollups that drive executive reliability conversations.
-- Run cross-product reliability assessments; lead incident response and post-incident learning across the org, turning outages into durable system and process change.
-- Review and shape strategy documents, blueprints, and RFCs across teams; mentor senior and staff engineers on the path to principal and consult on leveling and calibration.
+- Lead architect for Twilio's central SRE organization, with horizontal scope across roughly **2,000 engineers** and all Twilio products.
+- **Reliability vision:** co-lead, with the SRE org leader, the technical vision for how all of Twilio engineering defines reliability. Designed a **codified, policy-driven scoring system** that rates each engineering domain, giving leadership comparable reliability data across the company.
+- **Observability replatform:** lead architect on the overhaul of Twilio's observability stack, moving from fully proprietary tooling to open-source components and managed services.
+- **Cloud-native platform migration:** SRE architect on Twilio's move from a sprawl of compute platforms to a cloud-native architecture in new regions that enforces domain boundaries.
+- **Engineering-wide incident review:** drive the incident review program and the operational review dashboards used in leadership's weekly reliability review, giving leaders a clear view of their teams' health.
+- Review strategy documents and RFCs across teams; mentor senior and staff engineers toward principal and consult on leveling and calibration.
+
+### Independent Consultant — Database Scaling & Reliability
+*Aug 2022 – Oct 2023 · Remote*
+
+- Advised companies on scaling their database tier: schema and replication design, capacity planning, and growth paths for MySQL under increasing load.
+- Provided reliability advisory: assessing operational risk, incident practices, and the architecture changes needed to make systems hold up at scale.
 
 ### Box — Principal Engineer, Data Infrastructure
-*Feb 2022 – Oct 2023 · Remote*
+*Feb 2022 – Aug 2022 · Remote*
 
-- Led the planning for migrating **thousands of MySQL databases** from Box's datacenter to Google Cloud — defined the migration strategy, sequencing, dependency map, and risk model for a multi-year, business-critical data-tier move.
+- Led the planning for migrating **thousands of MySQL databases** from Box's datacenter to Google Cloud: defined the strategy, sequencing, dependency map, and risk model for a multi-year, business-critical data-tier move.
 - Set technical direction for Box's data-infrastructure roadmap; partnered with platform, SRE, and product teams to align datastore choices with reliability and cost goals.
 - Acted as the senior-IC voice on data-architecture review for proposals touching storage, replication, and capacity.
 
@@ -52,7 +58,7 @@ Senior IC architect with 14+ years operating data infrastructure and reliability
 - Designed, deployed, and operated the MySQL data tier behind SendGrid's mail pipeline — the system delivering **trillions of emails** for the company's flagship product.
 - Drove MySQL architecture from inception to production across the company; owned schema design, replication topology, capacity planning, and the SLOs that the pipeline depended on.
 - Adapted and rolled out an engineering career-ladder framework (drawing on Rent the Runway's published model) used to level and calibrate the IC track.
-- Wrote "On Being a Principal Engineer" (Jan 2019) — the post that defined the role for SendGrid's IC track and built a wide cross-industry network of principal engineers.
+- Defined the principal engineer role for SendGrid's IC track (later published as "On Being a Principal Engineer").
 - Stayed through SendGrid's IPO and the 2019 Twilio acquisition; promoted into Senior Principal as part of that transition.
 
 ## Publications
@@ -61,6 +67,7 @@ Senior IC architect with 14+ years operating data infrastructure and reliability
 - **"On Being a Principal Engineer"** — *blog.dbsmasher.com*, January 2019.
 - **"The reality of being a principal engineer"** — *LeadDev*.
 - **"The road to senior individual contributor"** — *LeadDev*.
+- **"What is senior IC? Flavours of technical leadership"** — *LeadDev Live*.
 - **"Best practice for seamless product integration"** — *LeadDev*.
 
 ## Selected Talks & Podcasts
@@ -68,6 +75,9 @@ Senior IC architect with 14+ years operating data infrastructure and reliability
 - **SCaLE 16x** — *Become a MySQL Guru.*
 - **AWS Summit Anaheim** — *How to Choose a Datastore.*
 - **DevOpsDays Los Angeles 2018** — *Working with DBAs in a DevOps World.*
+- *Stories from the DBA Trenches.*
+- **Real World DevOps** (Mike Julian), episode 1.
+- **Authority Issues** (Rachel Perkins & Kendall Miller), episode 21.
 - **Arrested DevOps** — *Principal Engineering with Silvia Botros.*
 - **Screaming in the Cloud** (Corey Quinn) — career paths and AWS migration.
 - **Ship It!** (Changelog #118) — *MySQL Performance.*
