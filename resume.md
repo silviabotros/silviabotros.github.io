@@ -12,7 +12,7 @@ Senior IC architect with nearly 15 years in data infrastructure and reliability 
 
 ## Selected Impact
 
-- Co-leading, with Twilio's SRE org leader, the **technical vision for how all of Twilio engineering defines and measures reliability**, backed by codified, policy-driven reliability scoring per engineering domain.
+- Co-leading, with Twilio's Senior Director of SRE, the **technical vision for how all of Twilio engineering defines and measures reliability**, backed by codified, policy-driven reliability scoring per engineering domain.
 - Lead architect on Twilio's **observability replatform**: moving from a fully proprietary stack to open-source components and managed services.
 - Owned company-scale incident response and post-incident learning at Twilio across **5,000+ engineers** (2019–2022).
 - Built SendGrid's database function from a team of one to five, running the MySQL tier behind a pipeline that delivered **trillions of emails**.
@@ -24,7 +24,7 @@ Senior IC architect with nearly 15 years in data infrastructure and reliability 
 *Oct 2023 – Present · Remote*
 
 - Lead architect for Twilio's central SRE organization, reporting to the VP of Platform, with horizontal scope across roughly **2,000 engineers** and all Twilio products.
-- **Reliability vision:** co-lead, with the SRE org leader, the technical vision for how all of Twilio engineering defines reliability. Designed a **codified, policy-driven scoring system** that rates each engineering domain, giving leadership comparable reliability data across the company.
+- **Reliability vision:** co-lead, with the Senior Director of SRE, the technical vision for how all of Twilio engineering defines reliability. Designed a **codified, policy-driven scoring system** that rates each engineering domain, giving leadership comparable reliability data across the company.
 - **Observability replatform:** lead architect on the overhaul of Twilio's observability stack, moving from fully proprietary tooling to open-source components and managed services.
 - **Cloud-native platform migration:** SRE architect on Twilio's move from a sprawl of compute platforms to a cloud-native architecture in new regions that enforces domain boundaries.
 - **Engineering-wide incident review:** drive the incident review program and the operational review dashboards used in leadership's weekly reliability review, giving leaders a clear view of their teams' health.
