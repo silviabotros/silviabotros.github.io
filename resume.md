@@ -43,7 +43,7 @@ Senior IC architect with nearly 15 years in data infrastructure and reliability 
 - Set technical direction for Box's data-infrastructure roadmap; partnered with platform, SRE, and product teams to align datastore choices with reliability and cost goals.
 - Acted as the senior-IC voice on data-architecture review for proposals touching storage, replication, and capacity.
 
-### Twilio — Sr Architect, Architecture Team
+### Twilio — Architect, Architecture Team
 *Feb 2019 – Feb 2022 · Remote*
 
 - Joined the central architecture team that was formed after Twilio's acquisition of SendGrid; reported to the Chief Architect with horizontal scope across **5,000+ engineers**.
