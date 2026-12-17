@@ -4,7 +4,7 @@ title: Resume
 permalink: /resume/
 ---
 
-silvia@dbsmasher.com · [linkedin.com/in/silviabotros](https://www.linkedin.com/in/silviabotros/) · [blog.dbsmasher.com](https://blog.dbsmasher.com/)
+silvia@dbsmasher.com · [linkedin.com/in/silviabotros](https://www.linkedin.com/in/silviabotros/) · [blog.dbsmasher.com](https://blog.dbsmasher.com/) · [Download PDF](/assets/Silvia_Botros_Resume.pdf)
 
 ## Summary
 
