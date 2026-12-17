@@ -20,10 +20,10 @@ Senior IC architect with nearly 15 years in data infrastructure and reliability 
 
 ## Experience
 
-### Twilio — Sr Architect, SRE Org
+### Twilio — Lead Architect, SRE Org
 *Oct 2023 – Present · Remote*
 
-- Lead architect for Twilio's central SRE organization, with horizontal scope across roughly **2,000 engineers** and all Twilio products.
+- Lead architect for Twilio's central SRE organization, reporting to the VP of Platform, with horizontal scope across roughly **2,000 engineers** and all Twilio products.
 - **Reliability vision:** co-lead, with the SRE org leader, the technical vision for how all of Twilio engineering defines reliability. Designed a **codified, policy-driven scoring system** that rates each engineering domain, giving leadership comparable reliability data across the company.
 - **Observability replatform:** lead architect on the overhaul of Twilio's observability stack, moving from fully proprietary tooling to open-source components and managed services.
 - **Cloud-native platform migration:** SRE architect on Twilio's move from a sprawl of compute platforms to a cloud-native architecture in new regions that enforces domain boundaries.
